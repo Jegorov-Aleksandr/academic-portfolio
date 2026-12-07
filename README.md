@@ -48,7 +48,4 @@ have been removed for privacy purposes.
 RSHU credit units are presented without conversion
 to ECTS.
 
-Any estimated GPA does not constitute an official
-credential evaluation.
-
 Official academic records can be provided upon request.
